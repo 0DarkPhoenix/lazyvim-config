@@ -9,6 +9,8 @@ local exclude_dirs = {
   ".pytest_cache",
   "**/__pycache__",
   "*.egg-info",
+  ".worktrees",
+  ".claude/worktrees",
 }
 
 return {
